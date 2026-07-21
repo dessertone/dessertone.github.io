@@ -1,0 +1,103 @@
+---
+import "../styles/global.css";
+
+const email = "ssjjd6318@gmail.com";
+const siteUrl = "https://dessertone.github.io";
+const year = new Date().getFullYear();
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta
+      name="description"
+      content="Academic homepage of Xu Peijie (徐培杰) at Sichuan University."
+    />
+    <meta name="theme-color" content="#111210" />
+    <link rel="canonical" href={siteUrl} />
+    <title>Xu Peijie (徐培杰) | Academic Homepage</title>
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={siteUrl} />
+    <meta property="og:title" content="Xu Peijie (徐培杰)" />
+    <meta
+      property="og:description"
+      content="Academic homepage · Sichuan University"
+    />
+    <meta property="og:image" content={`${siteUrl}/og.png`} />
+    <meta property="og:image:alt" content="Xu Peijie — Sichuan University" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Xu Peijie (徐培杰)" />
+    <meta
+      name="twitter:description"
+      content="Academic homepage · Sichuan University"
+    />
+    <meta name="twitter:image" content={`${siteUrl}/og.png`} />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="monogram" href="/" aria-label="Xu Peijie home">
+          <span>XP</span>
+          <span class="accent-dot" aria-hidden="true"></span>
+        </a>
+
+        <nav aria-label="Primary navigation">
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
+
+      <main id="main-content">
+        <section class="hero" id="about" aria-labelledby="page-title">
+          <div class="identity">
+            <p class="eyebrow">Academic homepage</p>
+            <h1 id="page-title" lang="zh-CN">徐培杰</h1>
+            <p class="romanized-name">Xu Peijie</p>
+          </div>
+
+          <aside class="profile" aria-label="Academic profile">
+            <div class="profile-block">
+              <p class="label">Affiliation</p>
+              <h2>Sichuan University</h2>
+              <p class="chinese-affiliation" lang="zh-CN">四川大学</p>
+            </div>
+
+            <div class="profile-rule" aria-hidden="true"></div>
+
+            <div class="profile-block" id="contact">
+              <p class="label">Academic contact</p>
+              <a class="email-link" href={`mailto:${email}`}>
+                <span>{email}</span>
+                <span class="arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </aside>
+        </section>
+
+        <section class="statement" aria-labelledby="statement-title">
+          <p class="section-index">01 / Profile</p>
+          <div>
+            <h2 id="statement-title">
+              Academic identity,<br />kept simple and verifiable.
+            </h2>
+            <p>
+              I am affiliated with Sichuan University. This page provides my
+              current academic identity and contact information for scholarly
+              correspondence.
+            </p>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <p>Xu Peijie · Sichuan University</p>
+        <p>© {year}</p>
+      </footer>
+    </div>
+  </body>
+</html>
